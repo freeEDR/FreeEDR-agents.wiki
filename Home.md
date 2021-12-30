@@ -1,7 +1,5 @@
 Welcome to the FreeEDR-agents wiki!
 
-Welcome to the FreeEDR-agents wiki!
-
 # Standalone Mode
 This mode of installation does not require backend. It provides standalone protection for your Windows host!
 
