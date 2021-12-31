@@ -14,4 +14,4 @@ start-process -verb runas -Filepath powershell -ArgumentList "-ExecutionPolicy B
 3. Paste the command into powershell, press ENTER (you will need local admin rights)
 
 # Full Mode
-Please refer to https://github.com/jymcheong/FreeEDR#demo
+Please refer to https://github.com/freeEDR#demo
