@@ -10,7 +10,7 @@ start-process -verb runas -Filepath powershell -ArgumentList "-ExecutionPolicy B
 
 ![](https://www.dropbox.com/s/87d1n6s54g6907l/Screenshot%202021-12-20%20at%201.42.51%20PM.png?raw=1) 
 
-2. Press WinKey + R, type `powershell` to start a powershell session 
+2. Press WinKey + R, type `powershell` then press enter to start a powershell session 
 3. Paste the command into powershell, press ENTER (you will need local admin rights)
 
 ## Using Install.exe
