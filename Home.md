@@ -13,5 +13,14 @@ start-process -verb runas -Filepath powershell -ArgumentList "-ExecutionPolicy B
 2. Press WinKey + R, type `powershell` to start a powershell session 
 3. Paste the command into powershell, press ENTER (you will need local admin rights)
 
+## Using Install.exe
+1. Alternatively, download https://github.com/freeEDR/installHelper/blob/main/install.exe.zip?raw=true
+1. Unzip to any folder
+1. Locate & right-click `install.exe` 
+1. Unblock the file since it is not signed
+1. Double-clicked `install.exe` to run
+
+![](https://github.com/freeEDR/installHelper/blob/main/unblock.png?raw=true)
+
 # Full Mode
 Please refer to https://github.com/freeEDR#demo
