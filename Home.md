@@ -7,7 +7,7 @@ This SOFTWARE PRODUCT is provided by THE PROVIDER "as is" and "with all faults."
 
 # PLEASE UNDERSTAND THE FOLLOWING BEFORE YOU PROCEED
 - FreeEDR protects the computer with APPLICATION CONTROL
-- That means ONLY files owned by `SYSTEM`, `TrustedInstaller` & `Administrators Group` are allowed to run
+- ONLY program & library files owned by `SYSTEM`, `TrustedInstaller` & `Administrators Group` are allowed to run
 - **If your existing program cannot start after installation, you WILL NEED TO WHITELIST it. 
 Please refer to** https://endpointdefense.notion.site/Troubleshooting-20e3e29d34044064ab384053c5ce282b#b5154cb3942b47398d246525d035bd2b
 
